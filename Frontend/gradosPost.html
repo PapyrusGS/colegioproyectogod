@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crear Grado</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        h1, h2 { color: #333; }
+        form { margin: 20px 0; }
+        input, select, button { margin: 5px; padding: 5px; }
+        .error { color: red; }
+    </style>
+</head>
+<body>
+    <h1>Gestión de Grados - Crear</h1>
+
+    <h2>Crear Grado</h2>
+    <form id="form-grado">
+        <input type="text" id="nombre" placeholder="Nombre del grado" required>
+        <select id="nivel" required>
+            <option value="">Selecciona un nivel</option>
+            <option value="Primaria">Primaria</option>
+            <option value="Secundaria">Secundaria</option>
+        </select>
+        <button type="submit">Crear</button>
+    </form>
+    <p id="error-grado" class="error"></p>
+
+    <script src="GradosPost.js"></script>
+</body>
+</html>

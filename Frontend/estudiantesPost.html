@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crear Estudiante</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        h1, h2 { color: #333; }
+        form { margin: 20px 0; }
+        input, button { margin: 5px; padding: 5px; }
+        .error { color: red; }
+    </style>
+</head>
+<body>
+    <h1>Gestión de Estudiantes - Crear</h1>
+
+    <!-- Formulario para Crear Estudiante -->
+    <h2>Crear Estudiante</h2>
+    <form id="form-estudiante">
+        <input type="text" id="nombre" placeholder="Nombre" required>
+        <input type="text" id="apellido1" placeholder="Primer Apellido" required>
+        <input type="text" id="apellido2" placeholder="Segundo Apellido">
+        <input type="date" id="fecha_nacimiento" required>
+        <input type="email" id="correo" placeholder="Correo">
+        <input type="text" id="direccion" placeholder="Dirección" required>
+        <input type="text" id="ci" placeholder="CI" required>
+        <input type="text" id="contacto" placeholder="Contacto" required>
+        <button type="submit">Crear</button>
+    </form>
+    <p id="error-estudiante" class="error"></p>
+
+    <script src="EstudiantesPost.js"></script>
+</body>
+</html>

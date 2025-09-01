@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crear Apoderados</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        h1, h2 { color: #333; }
+        form { margin: 20px 0; }
+        input, select, button { margin: 5px; padding: 5px; }
+        .error { color: red; }
+    </style>
+</head>
+<body>
+    <h1>Gestión de Apoderados - Crear</h1>
+
+    <!-- Formulario para Crear Apoderado -->
+    <h2>Crear Apoderado</h2>
+    <form id="form-apoderado">
+        <input type="text" id="nombre" placeholder="Nombre" required>
+        <input type="text" id="apellido1" placeholder="Primer Apellido" required>
+        <input type="text" id="apellido2" placeholder="Segundo Apellido">
+        <input type="email" id="correo" placeholder="Correo">
+        <input type="text" id="direccion" placeholder="Dirección" required>
+        <input type="text" id="ci" placeholder="CI" required>
+        <input type="text" id="contacto" placeholder="Contacto" required>
+        <button type="submit">Crear</button>
+    </form>
+    <p id="error-apoderado" class="error"></p>
+
+    <!-- Formulario para Crear Relación -->
+    <h2>Crear Tipo de Relación</h2>
+    <form id="form-relacion">
+        <input type="text" id="nombre-relacion" placeholder="Nombre de la relación" required>
+        <button type="submit">Crear</button>
+    </form>
+    <p id="error-relacion" class="error"></p>
+
+    <!-- Formulario para Crear Relación Estudiante-Apoderado -->
+    <h2>Crear Relación Estudiante-Apoderado</h2>
+    <form id="form-estudiante-apoderado">
+        <select id="id_estudiante" required>
+            <option value="">Selecciona un estudiante</option>
+            <!-- Opciones cargadas dinámicamente -->
+        </select>
+        <select id="id_apoderado" required>
+            <option value="">Selecciona un apoderado</option>
+            <!-- Opciones cargadas dinámicamente -->
+        </select>
+        <select id="id_relacion_ea" required>
+            <option value="">Selecciona una relación</option>
+            <!-- Opciones cargadas dinámicamente -->
+        </select>
+        <button type="submit">Crear</button>
+    </form>
+    <p id="error-estudiante-apoderado" class="error"></p>
+
+    <script src="apoderadosPost.js"></script>
+</body>
+</html>

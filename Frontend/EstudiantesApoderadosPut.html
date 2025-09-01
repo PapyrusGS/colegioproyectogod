@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Actualizar Relación Estudiante-Apoderado</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        h1, h2 { color: #333; }
+        ul { list-style: none; padding: 0; }
+        li { margin: 10px 0; padding: 10px; border: 1px solid #ccc; }
+        form { margin: 20px 0; }
+        select, button { margin: 5px; padding: 5px; }
+        .error { color: red; }
+    </style>
+</head>
+<body>
+    <h1>Gestión de Relaciones Estudiante-Apoderado - Actualizar</h1>
+
+    <!-- Lista de Relaciones Estudiante-Apoderado -->
+    <h2>Seleccionar Relación Estudiante-Apoderado para Actualizar</h2>
+    <ul id="datos-estudiantes-apoderados"></ul>
+    <form id="form-estudiante-apoderado">
+        <input type="hidden" id="id_estudiante_apoderado">
+        <select id="id_estudiante" required>
+            <option value="">Selecciona un estudiante</option>
+            <!-- Opciones cargadas dinámicamente -->
+        </select>
+        <select id="id_apoderado" required>
+            <option value="">Selecciona un apoderado</option>
+            <!-- Opciones cargadas dinámicamente -->
+        </select>
+        <select id="id_relacion" required>
+            <option value="">Selecciona una relación</option>
+            <!-- Opciones cargadas dinámicamente -->
+        </select>
+        <button type="submit">Actualizar</button>
+        <button type="button" id="cancelar">Cancelar</button>
+    </form>
+    <p id="error-estudiante-apoderado" class="error"></p>
+
+    <script src="EstudiantesApoderadosPut.js"></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crear Aula</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        h1 { color: #333; }
+        form { margin: 20px 0; }
+        input, select, button { margin: 5px; padding: 5px; }
+        .error { color: red; }
+    </style>
+</head>
+<body>
+    <h1>Gestión de Aulas - Crear</h1>
+    <form id="form-aula">
+        <input type="text" id="nombre" placeholder="Nombre" required maxlength="50">
+        <input type="text" id="ubicacion" placeholder="Ubicación" required maxlength="50">
+        <input type="number" id="capacidad" placeholder="Capacidad" required min="1">
+        <select id="es_laboratorio" required>
+            <option value="">¿Es laboratorio?</option>
+            <option value="1">Sí</option>
+            <option value="0">No</option>
+        </select>
+        <button type="submit">Crear</button>
+    </form>
+    <p id="error-aula" class="error"></p>
+
+    <script src="AulasPost.js"></script>
+</body>
+</html>

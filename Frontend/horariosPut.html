@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Actualizar Horario</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        h1, h2 { color: #333; }
+        ul { list-style: none; padding: 0; }
+        li { margin: 10px 0; padding: 10px; border: 1px solid #ccc; }
+        form { margin: 20px 0; }
+        select, input, button { margin: 5px; padding: 5px; }
+        .error { color: red; }
+    </style>
+</head>
+<body>
+    <h1>Gestión de Horarios - Actualizar</h1>
+
+    <!-- Lista de Horarios -->
+    <h2>Seleccionar Horario para Actualizar</h2>
+    <ul id="datos-horarios"></ul>
+    <form id="form-horario">
+        <input type="hidden" id="id_horario">
+        <select id="id_grado" required>
+            <option value="">Selecciona un grado</option>
+        </select>
+        <select id="id_aula" required>
+            <option value="">Selecciona un aula</option>
+        </select>
+        <select id="dia" required>
+            <option value="">Selecciona un día</option>
+            <option value="Lunes">Lunes</option>
+            <option value="Martes">Martes</option>
+            <option value="Miércoles">Miércoles</option>
+            <option value="Jueves">Jueves</option>
+            <option value="Viernes">Viernes</option>
+        </select>
+        <input type="time" id="hora_inicio" required>
+        <input type="time" id="hora_fin" required>
+        <button type="submit">Actualizar</button>
+        <button type="button" id="cancelar">Cancelar</button>
+    </form>
+    <p id="error-horario" class="error"></p>
+
+    <script src="HorariosPut.js"></script>
+</body>
+</html>

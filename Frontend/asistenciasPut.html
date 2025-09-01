@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Actualizar Asistencia</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        h1, h2 { color: #333; }
+        ul { list-style: none; padding: 0; }
+        li { margin: 10px 0; padding: 10px; border: 1px solid #ccc; }
+        form { margin: 20px 0; }
+        select, input, button { margin: 5px; padding: 5px; }
+        .error { color: red; }
+    </style>
+</head>
+<body>
+    <h1>Gestión de Asistencias - Actualizar</h1>
+
+    <!-- Lista de Asistencias -->
+    <h2>Seleccionar Asistencia para Actualizar</h2>
+    <ul id="datos-asistencias"></ul>
+    <form id="form-asistencia">
+        <input type="hidden" id="id_asistencia">
+        <select id="id_estudiante" required>
+            <option value="">Seleccione un estudiante</option>
+        </select>
+        <select id="id_horario" required>
+            <option value="">Seleccione un horario</option>
+        </select>
+        <input type="date" id="fecha" required>
+        <select id="estado" required>
+            <option value="">Seleccione un estado</option>
+            <option value="Presente">Presente</option>
+            <option value="Ausente">Ausente</option>
+            <option value="Tardanza">Tardanza</option>
+        </select>
+        <button type="submit">Actualizar</button>
+        <button type="button" id="cancelar">Cancelar</button>
+    </form>
+    <p id="error-asistencia" class="error"></p>
+
+    <script src="AsistenciasPut.js"></script>
+</body>
+</html>

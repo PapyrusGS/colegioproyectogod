@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crear Asignatura</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        h1 { color: #333; }
+        form { margin: 20px 0; }
+        input, textarea, button { margin: 5px; padding: 5px; }
+        textarea { width: 300px; height: 100px; }
+        .error { color: red; }
+    </style>
+</head>
+<body>
+    <h1>Gestión de Asignaturas - Crear</h1>
+
+    <!-- Formulario para Crear Asignatura -->
+    <form id="form-asignatura">
+        <input type="text" id="nombre" placeholder="Nombre de la asignatura" required>
+        <textarea id="descripcion" placeholder="Descripción (opcional)"></textarea>
+        <button type="submit">Crear</button>
+    </form>
+    <p id="error-asignatura" class="error"></p>
+
+    <script src="AsignaturasPost.js"></script>
+</body>
+</html>

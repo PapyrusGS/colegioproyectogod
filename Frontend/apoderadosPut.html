@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Actualizar Apoderados</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        h1, h2 { color: #333; }
+        ul { list-style: none; padding: 0; }
+        li { margin: 10px 0; padding: 10px; border: 1px solid #ccc; }
+        form { margin: 20px 0; }
+        input, select, button { margin: 5px; padding: 5px; }
+        .error { color: red; }
+    </style>
+</head>
+<body>
+    <h1>Gestión de Apoderados - Actualizar</h1>
+
+    <!-- Lista de Apoderados -->
+    <h2>Seleccionar Apoderado para Actualizar</h2>
+    <ul id="datos-apoderados"></ul>
+    <form id="form-apoderado">
+        <input type="hidden" id="id_apoderado">
+        <input type="text" id="nombre" placeholder="Nombre" required>
+        <input type="text" id="apellido1" placeholder="Primer Apellido" required>
+        <input type="text" id="apellido2" placeholder="Segundo Apellido">
+        <input type="email" id="correo" placeholder="Correo">
+        <input type="text" id="direccion" placeholder="Dirección" required>
+        <input type="text" id="ci" placeholder="CI" required>
+        <input type="text" id="contacto" placeholder="Contacto" required>
+        <button type="submit">Actualizar</button>
+        <button type="button" id="cancelar">Cancelar</button>
+    </form>
+    <p id="error-apoderado" class="error"></p>
+
+    <!-- Lista de Relaciones -->
+    <h2>Seleccionar Tipo de Relación para Actualizar</h2>
+    <ul id="datos-relaciones"></ul>
+    <form id="form-relacion">
+        <input type="hidden" id="id_relacion">
+        <input type="text" id="nombre-relacion" placeholder="Nombre de la relación" required>
+        <button type="submit">Actualizar</button>
+        <button type="button" id="cancelar-relacion">Cancelar</button>
+    </form>
+    <p id="error-relacion" class="error"></p>
+
+    <!-- Lista de Relaciones Estudiante-Apoderado -->
+    <h2>Seleccionar Relación Estudiante-Apoderado para Actualizar</h2>
+    <ul id="datos-estudiantes-apoderados"></ul>
+    <form id="form-estudiante-apoderado">
+        <input type="hidden" id="id_estudiante_apoderado">
+        <select id="id_estudiante" required>
+            <option value="">Selecciona un estudiante</option>
+            <!-- Opciones cargadas dinámicamente -->
+        </select>
+        <select id="id_apoderado" required>
+            <option value="">Selecciona un apoderado</option>
+            <!-- Opciones cargadas dinámicamente -->
+        </select>
+        <select id="id_relacion_ea" required>
+            <option value="">Selecciona una relación</option>
+            <!-- Opciones cargadas dinámicamente -->
+        </select>
+        <button type="submit">Actualizar</button>
+        <button type="button" id="cancelar-estudiante-apoderado">Cancelar</button>
+    </form>
+    <p id="error-estudiante-apoderado" class="error"></p>
+
+    <script src="apoderadosPut.js"></script>
+</body>
+</html>

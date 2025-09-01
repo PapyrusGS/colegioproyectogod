@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Actualizar Grado-Asignatura</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        h1, h2 { color: #333; }
+        ul { list-style: none; padding: 0; }
+        li { margin: 10px 0; padding: 10px; border: 1px solid #ccc; }
+        form { margin: 20px 0; }
+        select, button { margin: 5px; padding: 5px; }
+        .error { color: red; }
+    </style>
+</head>
+<body>
+    <h1>Gestión de Grados-Asignaturas - Actualizar</h1>
+
+    <!-- Lista de Grados-Asignaturas -->
+    <h2>Seleccionar Grado-Asignatura para Actualizar</h2>
+    <ul id="datos-grados-asignaturas"></ul>
+    <form id="form-grado-asignatura">
+        <input type="hidden" id="id_grado_asignatura">
+        <select id="id_grado" required>
+            <option value="">Seleccione un grado</option>
+        </select>
+        <select id="id_asignatura" required>
+            <option value="">Seleccione una asignatura</option>
+        </select>
+        <button type="submit">Actualizar</button>
+        <button type="button" id="cancelar">Cancelar</button>
+    </form>
+    <p id="error-grado-asignatura" class="error"></p>
+
+    <script src="GradosAsignaturasPut.js"></script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crear Asignatura-Profesor</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        h1, h2 { color: #333; }
+        form { margin: 20px 0; }
+        select, input, button { margin: 5px; padding: 5px; }
+        .error { color: red; }
+    </style>
+</head>
+<body>
+    <h1>Gestión de Asignaturas-Profesores - Crear</h1>
+
+    <!-- Formulario para Crear Asignatura-Profesor -->
+    <h2>Crear Asignatura-Profesor</h2>
+    <form id="form-asignatura-profesor">
+        <select id="id_personal" required>
+            <option value="">Selecciona un profesor</option>
+        </select>
+        <select id="id_grado" required>
+            <option value="">Selecciona un grado</option>
+        </select>
+        <input type="text" id="nombre_asignatura" placeholder="Nombre de la asignatura" required>
+        <button type="submit">Crear</button>
+    </form>
+    <p id="error-asignatura-profesor" class="error"></p>
+
+    <script src="AsignaturasProfesoresPost.js"></script>
+</body>
+</html>

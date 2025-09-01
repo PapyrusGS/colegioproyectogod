@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Actualizar Asignatura-Profesor</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        h1, h2 { color: #333; }
+        ul { list-style: none; padding: 0; }
+        li { margin: 10px 0; padding: 10px; border: 1px solid #ccc; }
+        form { margin: 20px 0; }
+        select, input, button { margin: 5px; padding: 5px; }
+        .error { color: red; }
+    </style>
+</head>
+<body>
+    <h1>Gestión de Asignaturas-Profesores - Actualizar</h1>
+
+    <!-- Lista de Asignaturas-Profesores -->
+    <h2>Seleccionar Asignatura-Profesor para Actualizar</h2>
+    <ul id="datos-asignaturas-profesores"></ul>
+    <form id="form-asignatura-profesor">
+        <input type="hidden" id="id_asignatura_profesor">
+        <select id="id_personal" required>
+            <option value="">Selecciona un profesor</option>
+        </select>
+        <select id="id_grado" required>
+            <option value="">Selecciona un grado</option>
+        </select>
+        <input type="text" id="nombre_asignatura" placeholder="Nombre de la asignatura" required>
+        <button type="submit">Actualizar</button>
+        <button type="button" id="cancelar">Cancelar</button>
+    </form>
+    <p id="error-asignatura-profesor" class="error"></p>
+
+    <script src="AsignaturasProfesoresPut.js"></script>
+</body>
+</html>

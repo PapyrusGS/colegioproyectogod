@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crear Asistencia de Personal</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        h1 { color: #333; }
+        form { margin: 20px 0; }
+        select, input, button { margin: 5px; padding: 5px; }
+        .error { color: red; }
+    </style>
+</head>
+<body>
+    <h1>Gestión de Asistencias de Personal - Crear</h1>
+
+    <!-- Formulario para Crear Asistencia -->
+    <form id="form-asistencia-personal">
+        <select id="id_personal" required>
+            <option value="">Seleccione un personal</option>
+        </select>
+        <input type="date" id="fecha" required>
+        <select id="estado" required>
+            <option value="">Seleccione un estado</option>
+            <option value="Presente">Presente</option>
+            <option value="Ausente">Ausente</option>
+            <option value="Tardanza">Tardanza</option>
+        </select>
+        <button type="submit">Crear</button>
+    </form>
+    <p id="error-asistencia-personal" class="error"></p>
+
+    <script src="AsistenciasPersonalPost.js"></script>
+</body>
+</html>

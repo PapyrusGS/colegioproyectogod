@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Actualizar Tipo de Relación</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        h1, h2 { color: #333; }
+        ul { list-style: none; padding: 0; }
+        li { margin: 10px 0; padding: 10px; border: 1px solid #ccc; }
+        form { margin: 20px 0; }
+        input, button { margin: 5px; padding: 5px; }
+        .error { color: red; }
+    </style>
+</head>
+<body>
+    <h1>Gestión de Tipos de Relación - Actualizar</h1>
+
+    <!-- Lista de Relaciones -->
+    <h2>Seleccionar Tipo de Relación para Actualizar</h2>
+    <ul id="datos-relaciones"></ul>
+    <form id="form-relacion">
+        <input type="hidden" id="id_relacion">
+        <input type="text" id="nombre-relacion" placeholder="Nombre de la relación" required>
+        <button type="submit">Actualizar</button>
+        <button type="button" id="cancelar">Cancelar</button>
+    </form>
+    <p id="error-relacion" class="error"></p>
+
+    <script src="RelacionApoderadosPut.js"></script>
+</body>
+</html>

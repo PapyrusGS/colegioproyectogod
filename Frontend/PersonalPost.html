@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crear Personal</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        h1 { color: #333; }
+        form { margin: 20px 0; }
+        input, select, button { margin: 5px; padding: 5px; }
+        .error { color: red; }
+    </style>
+</head>
+<body>
+    <h1>Gestión de Personal - Crear</h1>
+    <form id="form-personal">
+        <select id="id_cargo" required>
+            <option value="">Seleccione un cargo</option>
+        </select>
+        <input type="text" id="nombre" placeholder="Nombre" required maxlength="50">
+        <input type="text" id="apellido1" placeholder="Primer Apellido" required maxlength="50">
+        <input type="text" id="apellido2" placeholder="Segundo Apellido" maxlength="50">
+        <input type="text" id="ci" placeholder="CI" required maxlength="15">
+        <input type="text" id="turno" placeholder="Turno" required maxlength="15">
+        <input type="email" id="correo" placeholder="Correo" required maxlength="50">
+        <input type="password" id="clave" placeholder="Clave" required maxlength="100">
+        <input type="text" id="contacto" placeholder="Contacto" required maxlength="15">
+        <select id="genero" required>
+            <option value="">Seleccione género</option>
+            <option value="Masculino">Masculino</option>
+            <option value="Femenino">Femenino</option>
+            <option value="Otro">Otro</option>
+        </select>
+        <button type="submit">Crear</button>
+    </form>
+    <p id="error-personal" class="error"></p>
+
+    <script src="PersonalPost.js"></script>
+</body>
+</html>
